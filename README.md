@@ -86,8 +86,8 @@ Incluye desde un monolito inicial hasta conceptos de comunicación entre servici
 ## 📫 Autor
 
 - 📧 Email: ivanraso02@gmail.com  
-- 🔗 LinkedIn: linkedin.com/in/ivan-garcia-raso  
-- 🐙 GitHub: github.com/IvanDataProjects  
+🔗 GitHub: [ivangarcia-backend](https://github.com/IvanDataProjects)  
+🔗 LinkedIn: [Iván García Raso](https://www.linkedin.com/in/ivan-garcia-raso)
 
 ---
 
